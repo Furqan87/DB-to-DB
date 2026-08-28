@@ -1,0 +1,14 @@
+SELECT * FROM HBL_INTEG_STAGE.HBL_HR_INTG_CONFIG_T t WHERE t.branch_code = '4444'
+AND t.INTEG_SOURCE= 'BranchWiseCostingGrossPKTransaction' ;
+
+SELECT * FROM HBL_INTEG_STAGE.HBL_PAYROLL_INTEG X WHERE X.INTEG_SOURCE= 'BranchWiseCostingGrossPKTransaction' 
+AND C8 LIKE '%June 2026%';
+
+
+Package = HBL_HR_PAY_PK_INT_PKG
+
+Branch Costing Files
+
+Each File has Unique Name for every integration type
+
+Main Concurrent Program Name : HBL-HR MISYS enzo Integration Payroll
